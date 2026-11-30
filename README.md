@@ -2,6 +2,8 @@
 
 The OpenAPI 3.1 description of the [Framera API](https://developer.framera.ai/docs), plus a ready-made Postman collection.
 
+[![Run in Postman](https://run.pstmn.io/button.svg)](https://www.postman.com/framera-ai-8225569/framera-ai/collection/60662239-1d27c93f-f556-44f2-b090-8126cdaba95e)
+
 Finished AI films, talking avatars, UGC ads, images, audio and swaps from one API. Highest quality, lowest price. You pay per request from a prepaid balance; `GET /v1/models` and `POST /v1/quotes` give live prices.
 
 ## Files
@@ -32,7 +34,7 @@ Keep keys on your server. Every request is real and paid from your balance, so p
 
 ## Import
 
-**Postman.** Import `postman/framera-api.postman_collection.json` and `postman/framera.postman_environment.json`, pick the "Framera API" environment, and paste your key into `apiKey`. You can also import `openapi.yaml` (or its raw URL) directly.
+**Postman.** Open the public collection with the **Run in Postman** button above ([Framera AI on Postman](https://www.postman.com/framera-ai-8225569/framera-ai/collection/60662239-1d27c93f-f556-44f2-b090-8126cdaba95e)) and fork it, or import `postman/framera-api.postman_collection.json` and `postman/framera.postman_environment.json`, pick the "Framera API" environment, and paste your key into `apiKey`. You can also import `openapi.yaml` (or its raw URL) directly.
 
 **Insomnia.** Create > Import, then choose `openapi.yaml` or paste the raw URL. Set the Bearer token on the collection to your key.
 
